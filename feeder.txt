@@ -1,0 +1,22 @@
+public void simulateOneDay(int birds){
+    double abnormal = Math.random();
+    double fed;
+    if (abnormal >= 0.95){
+        currentFood = 0;
+    }
+    else{
+        for(int i = 0, i <bird; i++){
+            fed = Math.random();
+            int fed_int = (int) (fed*50)
+            currendFood -= fed;
+            if (currentFood < 0){
+                currentFood = 0;
+            }
+        }
+    }
+}
+
+public int simulateManyDays(int numBirds, int numDays){
+    int counter = 0;
+    for(int i = 0; i < numDays; i++)
+}
